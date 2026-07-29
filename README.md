@@ -107,7 +107,7 @@ To achieve optimal performance on different datasets, we strongly recommend the 
 * **SBP Dimension:** The dimension of Semantic Basis Primitives (SBP) is optimally set to **`384`**.
 * **Theta ($\theta$) Value Adjustment:** The parameter $\theta$ in our alignment module is sensitive to dataset characteristics. We recommend:
   * For **MoCA** dataset: `theta = 0.458`
-  * For **YUV** dataset: `theta = 0.158`
+  * For **YUV** dataset: `theta = 0.7`
 *(Note: In future work, $\theta$ can be extended as a learnable parameter rather than a fixed scalar.)*
 
 
