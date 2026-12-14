@@ -1,6 +1,6 @@
 # [YUV20K: A Complexity-Driven Benchmark and Trajectory-Aware Alignment Model for Video Camouflaged Object Detection]
 
-[![Paper](https://img.shields.io/badge/arXiv-Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.09985)
+[![Paper](https://img.shields.io/badge/arXiv-Paper-B31B1B?style=flat-square&logo=arxiv&logoColor=white)]([https://arxiv.org/abs/2604.09985](https://link.springer.com/article/10.1007/s44267-026-00132-2))
 [![Dataset: Google Drive](https://img.shields.io/badge/Dataset-Google_Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/14fnzXft8mlU5Sp2r6RFNRhSgt6yht86N?usp=drive_link)
 [![Dataset: Baidu Netdisk](https://img.shields.io/badge/Baidu_Netdisk-Code:_YUV2-066bfa?style=flat-square&logo=baidu&logoColor=white)](https://pan.baidu.com/s/1tfNBW0EGh71v_drqSwcFCQ)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by-nc/4.0/)
@@ -132,6 +132,7 @@ The raw videos included in this dataset are collected from public internet sourc
 
 If you find our paper or the YUV20K dataset useful for your research, please consider citing:
 (如果您认为我们的论文或 YUV20K 数据集对您的研究有帮助，请考虑引用：)
+https://link.springer.com/article/10.1007/s44267-026-00132-2
 ```bibtex
 @article{liu2026yuv20k,
   title={YUV20K: a complexity-driven benchmark and trajectory-aware alignment model for video camouflaged object detection},
