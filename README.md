@@ -18,9 +18,6 @@
 | :--- | :--- | :---: |
 | 2026-04 | Paper submission | ✅ |
 | 2026-05 | Release YUV20K dataset on Google Drive & Baidu Netdisk | ✅ |
-| 2026 | Release source code |  |
-
-
 
 ---
 ## 📑 Table of Contents
@@ -137,10 +134,14 @@ If you find our paper or the YUV20K dataset useful for your research, please con
 (如果您认为我们的论文或 YUV20K 数据集对您的研究有帮助，请考虑引用：)
 ```bibtex
 @article{liu2026yuv20k,
-  title={YUV20K: A Complexity-Driven Benchmark and Trajectory-Aware Alignment Model for Video Camouflaged Object Detection},
+  title={YUV20K: a complexity-driven benchmark and trajectory-aware alignment model for video camouflaged object detection},
   author={Liu, Yiyu and Ye, Shuo and Hao, Chao and Yu, Zitong},
-  journal={arXiv preprint arXiv:2604.09985},
-  year={2026}
+  journal={Visual Intelligence},
+  volume={4},
+  number={1},
+  pages={30},
+  year={2026},
+  publisher={Springer}
 }
 
 
